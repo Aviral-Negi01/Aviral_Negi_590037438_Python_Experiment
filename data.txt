@@ -1,0 +1,4 @@
+Hello Python
+This is file handling.
+New line added.
+New line added.
